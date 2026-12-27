@@ -24,7 +24,7 @@ Run unlimited profiles from one Linux machine. Platforms see completely differen
 
 ```bash
 # Clone
-git clone https://github.com/potionxyz/veilbrowse.git
+git clone https://github.com/narphaaa/veilbrowse.git
 cd veilbrowse
 
 # Install dependencies
